@@ -10,15 +10,23 @@ from data import CHART, EVENTS, SHOWS
 
 # -------- Level 1 --------
 # Every open seat, as a list of (row, seat).
+
 def open_seats(chart):
-    return None
+    seats = []
+
+    for row_index, row in enumerate(chart):
+        for seat_index, seat in enumerate(row):
+            if seat == "O":
+                seats.append((row_index + 1, seat_index + 1))
+
+    return seats
+
 
 
 # -------- Level 2 --------
 # Every way to seat `size` people side by side in one row.
 # Each way is a list of (row, seat).
-def all_spots(chart, size):
-    return None
+
 
 
 # -------- Level 3 --------
